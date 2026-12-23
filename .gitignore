@@ -1,2 +1,5 @@
 # Ignore joblib model files
 *.joblib
+/src/pyrisk.egg-info
+/src/pyrisk/__pycache__/
+.vscode
