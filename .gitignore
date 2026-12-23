@@ -1,0 +1,2 @@
+# Ignore joblib model files
+*.joblib
