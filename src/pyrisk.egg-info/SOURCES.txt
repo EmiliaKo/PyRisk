@@ -1,7 +1,9 @@
 README.md
 pyproject.toml
+src/pyrisk/DistrubutionStress.py
 src/pyrisk/__init__.py
 src/pyrisk/base.py
+src/pyrisk/config.py
 src/pyrisk.egg-info/PKG-INFO
 src/pyrisk.egg-info/SOURCES.txt
 src/pyrisk.egg-info/dependency_links.txt
